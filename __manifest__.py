@@ -1,6 +1,6 @@
 {
     "name": "GRG WhatsApp Connector",
-    "version": "19.0.1.2.0",
+    "version": "19.0.1.3.0",
     "category": "Point of Sale",
     "summary": "Send POS receipts and invoices on WhatsApp via QR login (no Meta API)",
     "author": "GoRetailGo",
